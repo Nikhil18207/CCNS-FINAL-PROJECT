@@ -1,0 +1,34 @@
+# Ignore virtual environments
+ccns/
+
+# Ignore large datasets
+y5G_Traffic_Datasets/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore environment and secret files
+.env
+.env.*
+
+# Ignore logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Ignore user/project-specific VSCode and JetBrains settings
+.vscode/
+.idea/
+
+# Ignore any processed data/output you may not want to track
+processed_combined_600_per_app.csv
